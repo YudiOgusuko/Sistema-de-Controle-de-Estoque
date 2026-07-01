@@ -1,0 +1,26 @@
+[
+  {
+    "codigo": "10",
+    "nome": "Samsumg",
+    "categoria": "Eletronicos",
+    "precoUnitario": 4550.0,
+    "quantidadeEmEstoque": 13,
+    "estoqueMinimo": 7
+  },
+  {
+    "codigo": "33",
+    "nome": "Fone De Ouvido",
+    "categoria": "Eletronicos",
+    "precoUnitario": 300.0,
+    "quantidadeEmEstoque": 23,
+    "estoqueMinimo": 8
+  },
+  {
+    "codigo": "20",
+    "nome": "Iphone",
+    "categoria": "Eletronicos",
+    "precoUnitario": 6999.0,
+    "quantidadeEmEstoque": 2,
+    "estoqueMinimo": 10
+  }
+]

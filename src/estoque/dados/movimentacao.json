@@ -1,0 +1,42 @@
+[
+  {
+    "id": "4ec4c96f-01e2-4920-8c23-aaee2487acdf",
+    "codigoProduto": "20",
+    "quantidade": 7,
+    "tipoMovimentacao": "Entrada",
+    "dataHora": "2026-06-30T19:57:48.7488464",
+    "motivo": "Extra"
+  },
+  {
+    "id": "23e937dc-8cdb-41a2-a98d-ab3a4b7fff21",
+    "codigoProduto": "33",
+    "quantidade": 3,
+    "tipoMovimentacao": "Entrada",
+    "dataHora": "2026-06-30T19:59:04.9686402",
+    "motivo": "Faltava"
+  },
+  {
+    "id": "51b66a61-b5cc-418b-9497-03695e7a72f0",
+    "codigoProduto": "20",
+    "quantidade": 8,
+    "tipoMovimentacao": "Saída",
+    "dataHora": "2026-06-30T20:12:35.8786533",
+    "motivo": "Vendas"
+  },
+  {
+    "id": "350f0cd9-1835-4421-96eb-52d4b9f3d437",
+    "codigoProduto": "33",
+    "quantidade": 15,
+    "tipoMovimentacao": "Entrada",
+    "dataHora": "2026-06-30T21:03:33.3521734",
+    "motivo": "extra"
+  },
+  {
+    "id": "c14e79af-123f-474a-8198-f1fd624b11ba",
+    "codigoProduto": "20",
+    "quantidade": 20,
+    "tipoMovimentacao": "Saída",
+    "dataHora": "2026-06-30T21:05:28.774979",
+    "motivo": "venda"
+  }
+]
